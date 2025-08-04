@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="yycy_translation_alert.list">
+      <field name="name">yycy_translation_alert list</field>
+      <field name="model">yycy_translation_alert.yycy_translation_alert</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </tree>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="yycy_translation_alert.action_window">
+      <field name="name">yycy_translation_alert window</field>
+      <field name="res_model">yycy_translation_alert.yycy_translation_alert</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="yycy_translation_alert.action_server">
+      <field name="name">yycy_translation_alert server</field>
+      <field name="model_id" ref="model_yycy_translation_alert_yycy_translation_alert"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "tree,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="yycy_translation_alert" id="yycy_translation_alert.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="yycy_translation_alert.menu_1" parent="yycy_translation_alert.menu_root"/>
+    <menuitem name="Menu 2" id="yycy_translation_alert.menu_2" parent="yycy_translation_alert.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="yycy_translation_alert.menu_1_list" parent="yycy_translation_alert.menu_1"
+              action="yycy_translation_alert.action_window"/>
+    <menuitem name="Server to list" id="yycy_translation_alert" parent="yycy_translation_alert.menu_2"
+              action="yycy_translation_alert.action_server"/>
+-->
+  </data>
+</odoo>
